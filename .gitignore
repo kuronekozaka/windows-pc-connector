@@ -1,0 +1,10 @@
+node_modules/
+dist/
+runtime/
+tmp/
+edge-extension/local-config.js
+tools/*.exe
+.env*
+*.log
+*.pem
+*.key

@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Edge ChatGPT Browser Connector",
+  "version": "0.3.0",
+  "description": "Local bridge for reading and operating Edge pages through ChatGPT.",
+  "permissions": ["tabs", "scripting", "storage", "debugger", "downloads", "bookmarks"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Edge ChatGPT Browser Connector",
+    "default_popup": "popup.html"
+  }
+}

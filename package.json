@@ -1,0 +1,31 @@
+{
+  "name": "edge-chatgpt-browser-connector",
+  "version": "0.5.0",
+  "private": true,
+  "type": "module",
+  "description": "Windows PC files, PowerShell, desktop applications and Edge control for ChatGPT through Secure MCP Tunnel.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev:http": "tsx src/http.ts",
+    "dev:stdio": "tsx src/stdio.ts",
+    "build": "tsc -p tsconfig.json && pwsh -NoProfile -File scripts/build-native.ps1",
+    "start:http": "node dist/http.js",
+    "start:stdio": "node dist/stdio.js",
+    "inspect": "npx @modelcontextprotocol/inspector@latest",
+    "verify": "node tests/static-verify.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/node": "^2.0.0",
+    "@modelcontextprotocol/server": "^2.0.0",
+    "ws": "^8.18.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/ws": "^8.5.0",
+    "tsx": "^4.20.0",
+    "typescript": "^6.0.0"
+  }
+}
